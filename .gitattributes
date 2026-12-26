@@ -1,0 +1,26 @@
+* text=auto
+
+# Build script and host sources
+*.ps1 text
+*.cs text
+*.config text
+
+# Web sources and docs
+*.html text
+*.css text
+*.js text
+*.json text
+*.md text
+*.txt text
+*.svg text
+
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff2 binary
+*.dll binary
+*.exe binary
+*.scr binary
+*.zip binary

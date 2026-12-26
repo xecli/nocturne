@@ -1,0 +1,53 @@
+/* Nocturne — shared type & foundations */
+@font-face {
+  font-family: 'Sora';
+  src: url('../fonts/Sora.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../fonts/JetBrainsMono.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI', 'Manrope', system-ui, sans-serif;
+  --font-body: 'Segoe UI Variable Text', 'Segoe UI', 'Manrope', system-ui, sans-serif;
+  --font-mono: var(--font-body);
+  --accent: #FFFFFF;
+  --accent-rgb: 255, 255, 255;
+  --ink: #000000;
+  --panel: #000000;
+  --panel-2: #0A0A0A;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #F2F2F3;
+  --muted: #9B9B9B;
+  --muted-2: #7C7C7C;
+  --note: #9A9AA2;
+  --label: #C9CEDC;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+::selection { background: rgba(var(--accent-rgb), 0.3); color: #fff; }
+
+/* thin, quiet scrollbars */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.2); border: 2px solid transparent; background-clip: padding-box; }

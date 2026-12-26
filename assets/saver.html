@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nocturne</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/saver.css">
+</head>
+<body class="saver">
+  <div id="stage">
+    <div id="scene-wrap">
+      <div id="bg-layer">
+        <div id="bg-art" class="bg-art"></div>
+        <div id="bg-dim"></div>
+      </div>
+      <canvas id="scene"></canvas>
+      <div id="vignette"></div>
+      <div id="clock">
+        <div class="clock-date"><span id="clock-date">—</span></div>
+        <div class="clock-time" id="clock-time">00:00</div>
+      </div>
+      <div id="effect-label">
+        <div class="label-top"><span class="label-line"></span><span id="label-kicker">NOCTURNE</span></div>
+        <div class="label-name" id="label-name">—</div>
+      </div>
+      <canvas id="fx-overlay"></canvas>
+    </div>
+    <div id="dim"></div>
+    <div id="hud" class="hidden">
+      <div class="hud-k">FPS</div><div class="hud-v accent" id="hud-fps">—</div>
+      <div class="hud-k">Frame time</div><div class="hud-v" id="hud-frame">—</div>
+      <div class="hud-k">Resolution</div><div class="hud-v" id="hud-res">—</div>
+      <div class="hud-k" hidden>Source</div><div class="hud-v" id="hud-src" hidden>—</div>
+      <div class="hud-k">Limit</div><div class="hud-v" id="hud-target">—</div>
+      <div class="hud-k">Quality</div><div class="hud-v" id="hud-quality">—</div>
+      <div class="hud-k" hidden>Pipeline</div><div class="hud-v" id="hud-pipe" hidden>—</div>
+    </div>
+    <div id="hint" class="hidden">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="3" width="11" height="18" rx="5.5"/><path d="M12 7v4"/></svg>
+      <span>Move the mouse or press <kbd>Esc</kbd> to exit</span>
+    </div>
+    <div id="fade"></div>
+    <div id="error-box" class="hidden"></div>
+  </div>
+
+  <script src="js/effects.js"></script>
+  <script src="js/fx-core.js"></script>
+  <script src="js/fx-clocks.js"></script>
+  <script src="js/fx-oled.js"></script>
+  <script src="js/fx-art.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/saver.js"></script>
+</body>
+</html>
